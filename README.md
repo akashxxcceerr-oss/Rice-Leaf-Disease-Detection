@@ -1,4 +1,4 @@
-# PRCP-1001: Rice Leaf Disease Detection
+# Rice Leaf Disease Detection
 
 Proof-of-concept 3-class rice leaf disease image classification project (`Bacterial leaf blight`, `Brown spot`, `Leaf smut`) built with TensorFlow/Keras and MobileNetV2 transfer learning.
 
