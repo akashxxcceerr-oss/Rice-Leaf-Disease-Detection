@@ -1,0 +1,360 @@
+<style>
+:root {
+    --forest: #244b3a;
+    --forest-dark: #19382b;
+    --sage: #e7eee8;
+    --ink: #26332c;
+    --muted: #6b776f;
+    --line: #e0e5df;
+    --canvas: #f5f6f2;
+    --surface: #ffffff;
+}
+
+.stApp,
+[data-testid="stAppViewContainer"] {
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stMain"] .block-container {
+    max-width: 1160px;
+    padding: 3rem 2rem 5rem;
+}
+
+.hero {
+    padding: 0.6rem 0 1.65rem;
+}
+
+.hero-kicker,
+.card-eyebrow,
+.probability-heading {
+    color: var(--forest);
+    font-size: 0.69rem;
+    font-weight: 700;
+    letter-spacing: 0.13em;
+}
+
+.hero-kicker {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 1.25rem;
+}
+
+.hero-mark {
+    display: inline-flex;
+    width: 1.75rem;
+    height: 1.75rem;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: var(--forest);
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 1rem;
+    letter-spacing: 0;
+}
+
+.hero h1 {
+    margin: 0;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(2.35rem, 5vw, 3.8rem);
+    font-weight: 500;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+}
+
+.hero h1 span {
+    color: var(--forest);
+}
+
+.hero > p {
+    max-width: 620px;
+    margin: 1rem 0 0;
+    color: var(--muted);
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+
+.notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin: 0.5rem 0 2.5rem;
+    padding: 1rem 1.15rem;
+    border: 1px solid #dfe6dc;
+    border-radius: 10px;
+    background: #edf2eb;
+}
+
+.notice-mark {
+    display: inline-flex;
+    flex: 0 0 1.35rem;
+    height: 1.35rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #97a995;
+    border-radius: 50%;
+    color: var(--forest);
+    font-family: Georgia, serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.notice p {
+    margin: 0;
+    color: #536157;
+    font-size: 0.87rem;
+    line-height: 1.55;
+}
+
+.notice strong {
+    color: var(--forest-dark);
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.9rem;
+    margin: 0.1rem 0 1.1rem;
+}
+
+.section-index {
+    display: inline-flex;
+    width: 2rem;
+    height: 2rem;
+    flex: 0 0 2rem;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #d8e1d8;
+    border-radius: 50%;
+    color: var(--forest);
+    font-family: Georgia, serif;
+    font-size: 0.9rem;
+}
+
+.section-heading h2 {
+    margin: 0;
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.55rem;
+    font-weight: 500;
+    letter-spacing: -0.02em;
+}
+
+.section-heading p {
+    margin: 0.35rem 0 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+    line-height: 1.5;
+}
+
+[data-testid="stFileUploader"] {
+    padding: 1.1rem 1.15rem 0.75rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    box-shadow: 0 5px 18px rgb(34 53 39 / 4%);
+}
+
+[data-testid="stFileUploader"] label {
+    color: var(--forest-dark);
+    font-weight: 600;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    border: 1px dashed #b9c7b9;
+    border-radius: 9px;
+    background: #fafbf9;
+}
+
+[data-testid="stFileUploader"] button {
+    border: 1px solid var(--forest);
+    border-radius: 7px;
+    background: var(--forest);
+    color: #ffffff;
+    font-weight: 600;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+[data-testid="stFileUploader"] button:hover {
+    border-color: var(--forest-dark);
+    background: var(--forest-dark);
+    color: #ffffff;
+}
+
+.guidance-card {
+    min-height: 14.8rem;
+    padding: 1.35rem 1.45rem;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface);
+    box-shadow: 0 5px 18px rgb(34 53 39 / 4%);
+}
+
+.guidance-card .card-eyebrow {
+    margin: 0 0 0.9rem;
+}
+
+.guidance-card ul {
+    margin: 0;
+    padding-left: 1.1rem;
+    color: #4f5c53;
+    font-size: 0.87rem;
+    line-height: 1.9;
+}
+
+.guidance-card li::marker {
+    color: #75917c;
+}
+
+.class-list {
+    margin-top: 1.2rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid #edf0eb;
+}
+
+.class-list > span {
+    color: #829087;
+    font-size: 0.62rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.class-list p {
+    margin: 0.4rem 0 0;
+    color: var(--forest-dark);
+    font-size: 0.79rem;
+    line-height: 1.5;
+}
+
+.class-list b {
+    padding: 0 0.2rem;
+    color: #9bad9e;
+}
+
+.section-divider {
+    height: 1px;
+    margin: 2.5rem 0 2rem;
+    background: var(--line);
+}
+
+[data-testid="stImage"] img {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgb(34 53 39 / 7%);
+}
+
+.result-card {
+    padding: 1.35rem 1.5rem 1.1rem;
+    border: 1px solid #dfe6dc;
+    border-radius: 12px;
+    background: #edf2eb;
+}
+
+.result-card .card-eyebrow {
+    margin: 0 0 0.7rem;
+}
+
+.result-card h3 {
+    margin: 0;
+    color: var(--forest-dark);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.6rem;
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+.result-caption {
+    margin: 1rem 0 0;
+    color: #68766b;
+    font-size: 0.77rem;
+}
+
+.confidence-value {
+    margin-top: 0.12rem;
+    color: var(--forest);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.2rem;
+    line-height: 1.2;
+}
+
+.confidence-value span {
+    padding-left: 0.12rem;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 1.1rem;
+}
+
+[data-testid="stProgress"] {
+    margin: 0.3rem 0 0.75rem;
+}
+
+[data-testid="stProgress"] > div > div {
+    background: var(--forest) !important;
+}
+
+.confidence-note {
+    margin: 0 0 1.6rem;
+    color: #7a857c;
+    font-size: 0.74rem;
+    line-height: 1.5;
+}
+
+.probability-heading {
+    margin-bottom: 0.85rem;
+    color: #768279;
+    font-size: 0.64rem;
+}
+
+.probability-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 0.65rem 0 0;
+    color: #4d5a50;
+    font-size: 0.82rem;
+}
+
+.probability-label strong {
+    color: var(--forest-dark);
+    font-variant-numeric: tabular-nums;
+}
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+@media (max-width: 640px) {
+    [data-testid="stMain"] .block-container {
+        padding: 1.8rem 1rem 3rem;
+    }
+
+    .hero {
+        padding-top: 0.2rem;
+    }
+
+    .hero h1 {
+        font-size: 2.45rem;
+    }
+
+    .notice {
+        margin-bottom: 2rem;
+        padding: 0.85rem;
+    }
+
+    [data-testid="stFileUploader"] {
+        padding: 0.85rem 0.8rem 0.5rem;
+    }
+
+    .guidance-card {
+        min-height: auto;
+        padding: 1.1rem 1.2rem;
+    }
+}
+</style>
